@@ -13,4 +13,4 @@ idf_component_register(SRCS "main.cpp"
                     "lib/DevBLib/ESP-IDF/libraries/pitchManager"
                     "lib/DevBLib/ESP-IDF/libraries/Utils"
                     "lib/DevBLib/ESP-IDF/libraries/wifiManager"
-                    REQUIRES esp_timer freertos esp_system esp_wifi esp_netif espressif__mdns esp_driver_gpio esp_driver_ledc esp_http_server)
+                    REQUIRES esp_timer freertos esp_system esp_wifi esp_netif esp_driver_gpio esp_driver_ledc esp_http_server)
